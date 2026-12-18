@@ -5,7 +5,7 @@ bridge daemon `rigstard` and RigStar's scripts and configuration) and the RigSta
 It is not an open-source licence. The third-party software inside the files keeps its own licence; see
 [Third-party software](#7-third-party-software).
 
-Copyright © 2026 Innovations America. All rights reserved.
+Copyright © 2026 Innovations America, LLC. All rights reserved.
 
 ## 1. What you may do
 
@@ -38,7 +38,7 @@ critical communications; do not rely on it for them.
 
 ## 5. Limit of liability
 
-To the extent the law allows, Innovations America is not liable for any damages arising from the Software or
+To the extent the law allows, Innovations America, LLC is not liable for any damages arising from the Software or
 its use, including damage to equipment, loss of data, and regulatory penalties.
 
 ## 6. Ending this licence
