@@ -59,3 +59,9 @@ reverse engineer as far as the LGPL allows for debugging such modifications. See
 This licence grants no rights in the names RigStar, RigStarPi or RigStarESP. Raspberry Pi is a trademark of
 Raspberry Pi Ltd; RigStar is not made, endorsed or supported by Raspberry Pi Ltd. Other names belong to their
 owners.
+
+## 9. Governing law
+
+This licence is governed by the laws of the State of Alabama, USA, without regard to its conflict-of-laws
+rules. Any dispute about it will be heard only in the state or federal courts located in Alabama, and you agree
+to their jurisdiction.
