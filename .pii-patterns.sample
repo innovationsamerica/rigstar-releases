@@ -1,0 +1,7 @@
+# Personal-data patterns blocked from commits and release notes by scripts/check-personal-info.sh.
+#
+#   cp .pii-patterns.sample .pii-patterns && vi .pii-patterns
+#
+# .pii-patterns is gitignored: never commit it. One pattern per line (callsigns, names, emails, host names);
+# lines starting with # are ignored. Each is matched case-insensitively as text and as ASCII hex.
+N0CALL
