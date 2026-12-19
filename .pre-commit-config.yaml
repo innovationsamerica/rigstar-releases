@@ -1,0 +1,23 @@
+# Install once: pre-commit install   (and cp .pii-patterns.sample .pii-patterns)
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.24.2
+    hooks:
+      - id: gitleaks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: [--maxkb=512]   # images and bundles go to Releases, never into git
+      - id: check-merge-conflict
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+  - repo: local
+    hooks:
+      - id: check-personal-info
+        name: personal data (incl. hex-encoded)
+        entry: scripts/check-personal-info.sh
+        language: system
